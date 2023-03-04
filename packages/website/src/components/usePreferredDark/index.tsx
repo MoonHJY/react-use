@@ -13,7 +13,7 @@ const Page = () => {
 export default Page;
 
 const Demo = () => {
-  const isDark = usePreferredDark();
+  const isDark = usePreferredDark(false);
 
   return <div>PreferredDark: {JSON.stringify(isDark)}</div>;
 };
